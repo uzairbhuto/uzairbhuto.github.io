@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.uzairtraders.fast",
+    "sha256_cert_fingerprints": ["45:A7:96:26:9A:8C:0E:67:72:EB:EC:C2:25:7F:E5:D6:37:9C:70:DD:A6:3F:4B:2E:42:62:0C:FB:5C:80:19:26"]
+  }
+}]
